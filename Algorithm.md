@@ -1,0 +1,20 @@
+    - Apply Dijkstra to find shortest sailing time path
+    - LOOO over path
+        - Refuel if needed by staying on island
+        - Dodge pirates by staying on an island when present on next island 
+    - IF no pirate dodging needed
+         - Output Dijkstra path with extra stays
+         - STOP
+    - Set bestPath to Dijkstra path, include dodging
+    - LOOP over alternative paths ordered shortest first ( Yen's algorithm )
+       - Ignore 1st path from Yen ( it has already be checked )
+       - LOOP over alt path
+           - Refuel if needed by staying on island
+           - Dodge pirates by staying on an island when present on next island 
+       - IF alternative path ( with any stays ) shorter than bestpath
+           - Set bestPath to alternative path including any stays
+        - IF no pirate dodging needed
+           - Output bestPath
+           - STOP
+        - ENDLOOP over alternative paths
+    - Output bestPath
