@@ -26,5 +26,6 @@ All link lines must appear before any other types
 1 | r for route
 2 | island name where boat starts
 3 | island name where boat is headed
+4 | fuel at start
 
 
